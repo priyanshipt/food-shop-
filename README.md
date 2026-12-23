@@ -237,36 +237,4 @@ Finally, you need to import the database file into the database container.
 > 
 > Admin:
 >     username: admin       | email: admin@gmail.com       | password: 1234567890
-> ```
-
-# Demo Images
-
-**HomePage**
-
-![Image](https://imgur.com/rncleZ0.png)
-
----
-
-**Slide of Homepage**
-
-![Image](https://imgur.com/uI1Umba.png)
-
----
-
-**Product Page**
-
-![Image](https://imgur.com/ExdAptJ.png)
-
----
-
-**Admin Manager Page**
-
-![Image](https://imgur.com/xOpAmb4.png)
-
-![Image](https://imgur.com/u8lXnsz.png)
-
----
-
-<p align="center">
-     <img src="https://img.shields.io/packagist/l/doctrine/orm.svg" data-origin="https://img.shields.io/packagist/l/doctrine/orm.svg" alt="license">
-</p>
+> ``` 
